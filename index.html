@@ -180,18 +180,22 @@ input,select,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #d5d
 .uploadBox{border:1.5px dashed #ff9900;background:#fffdf7;border-radius:14px;padding:12px;margin:8px 0;text-align:center}
 .uploadBox label{display:inline-block;background:#131921;color:#ff9900;padding:8px 14px;border-radius:10px;font-weight:800;font-size:13px;cursor:pointer}
 
-.splash{position:fixed;inset:0;z-index:20;overflow-y:auto;background:#131921;color:#fff;transition:opacity .25s ease}
+.splash{position:fixed;inset:0;z-index:20;overflow-y:auto;background:#0b121a;color:#fff;transition:opacity .25s ease}
 .splash.hide{opacity:0;pointer-events:none}
-.splashHero{position:relative;min-height:78vh;display:flex;align-items:center;justify-content:center;padding:28px 20px;text-align:center;background:linear-gradient(to bottom,rgba(19,25,33,.82),rgba(19,25,33,.72) 52%,rgba(19,25,33,.98)),url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1100&auto=format&fit=crop") center/cover no-repeat}
+.splashHero{position:relative;min-height:84vh;display:flex;align-items:center;justify-content:center;padding:34px 20px 28px;text-align:center;background:linear-gradient(to bottom,rgba(11,18,26,.62),rgba(11,18,26,.76) 56%,rgba(11,18,26,.98)),url("https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&auto=format&fit=crop") center/cover no-repeat}
 .splashHeroBox{max-width:460px;width:100%}
-.splashBrandRow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,153,0,.45);padding:5px 12px;border-radius:999px;font-size:12px;font-weight:800;margin-bottom:14px}
+.splashLogoStack{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;margin:2px auto 14px}
+.splashLogoSvg{width:104px;height:86px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.45))}
+.splashLogoWord{font-size:30px;font-weight:900;letter-spacing:.6px;color:#e5e7eb;line-height:1}
+.splashLogoWord span{color:#22c55e}
+.splashBrandRow{display:inline-flex;align-items:center;gap:8px;background:rgba(15,23,42,.72);border:1px solid rgba(255,255,255,.22);padding:7px 16px;border-radius:999px;font-size:13px;font-weight:800;margin-bottom:14px;backdrop-filter:blur(6px)}
 .splashBrandRow img{width:22px;height:22px;border-radius:6px;object-fit:cover}
-.splashH1{font-size:30px;font-weight:900;line-height:1.35;margin:0 0 12px}
-.splashSub{font-size:15px;line-height:1.8;color:#e5e7eb;margin:0 0 22px}
-.splashActions{display:flex;flex-direction:column;gap:10px;max-width:300px;margin:0 auto}
-.splashBtnPrimary{border:0;background:#ff9900;color:#131921;font-weight:900;font-size:15px;padding:13px 18px;border-radius:10px;cursor:pointer}
-.splashBtnGhost{border:1.5px solid rgba(255,255,255,.72);background:rgba(19,25,33,.55);color:#fff;font-weight:800;font-size:14px;padding:12px 18px;border-radius:10px;cursor:pointer}
-.splashInlinePitch{max-width:480px;margin:16px auto 0;font-size:13.5px;line-height:1.85;color:#f3f4f6;text-align:center;padding:0 6px}
+.splashH1{font-size:31px;font-weight:900;line-height:1.32;margin:0 0 12px;text-shadow:0 4px 16px rgba(0,0,0,.65)}
+.splashSub{font-size:14.5px;line-height:1.85;color:#e5e7eb;margin:0 0 22px;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.splashActions{display:flex;flex-direction:column;gap:12px;max-width:420px;width:100%;margin:0 auto}
+.splashBtnPrimary{border:0;background:#f59e0b;color:#111827;font-weight:900;font-size:17px;padding:15px 20px;border-radius:14px;cursor:pointer;box-shadow:0 8px 22px rgba(245,158,11,.28)}
+.splashBtnGhost{border:1.5px solid rgba(255,255,255,.35);background:rgba(15,23,42,.72);color:#fff;font-weight:800;font-size:16px;padding:14px 20px;border-radius:14px;cursor:pointer;backdrop-filter:blur(6px)}
+.splashInlinePitch{max-width:460px;margin:18px auto 0;font-size:13.5px;line-height:1.85;color:#d1d5db;text-align:center;padding:0 6px}
 .splashHow{background:#232f3e;padding:26px 20px 48px;border-top:1px solid rgba(255,255,255,.08)}
 .splashHowInner{max-width:520px;margin:0 auto}
 .splashHow h2{margin:0 0 16px;font-size:22px;font-weight:900;text-align:center}
@@ -209,6 +213,19 @@ input,select,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #d5d
         <img src="IMG_2487.png" alt="ISTAJIR">
         <span data-i18n="splashBadge">ISTAJIR • شريك الإيجار والبيع في موريتانيا</span>
       </div>
+
+      <div class="splashLogoStack" aria-label="ISTAJIR">
+        <svg class="splashLogoSvg" viewBox="0 0 120 96" aria-hidden="true">
+          <path d="M18 74V40l20-10v44H18z" fill="#15803d"/>
+          <path d="M40 74V18l24 12v44H40z" fill="#16a34a"/>
+          <path d="M66 74V32l32 15v27H66z" fill="#f97316"/>
+          <rect x="49" y="42" width="10" height="32" rx="1.5" fill="#0f172a" opacity=".55"/>
+          <path d="M10 84c28-11 72-11 100 0" stroke="#f97316" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+          <path d="M10 88c22-6 42-6 58 0" stroke="#16a34a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div class="splashLogoWord">ISTA<span>JIR</span></div>
+      </div>
+
       <h1 class="splashH1" data-i18n="splashH1">سوق متكامل لبيع<br>وتأجير المنازل والسيارات</h1>
       <p class="splashSub" data-i18n="splashSub">منصة ISTAJIR شريك يعمل على تسهيل إيجاد الإيجار والبيع في موريتانيا، ونوصل البائع بالمشتري مباشرة دون تدخل بينهم.</p>
       <div class="splashActions">
@@ -723,12 +740,12 @@ window.closeSplash = function () {
 
 (function initDynamicSplashHero(){
   var heroImgs = [
-    "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1100&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1100&auto=format&fit=crop"
+    "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&auto=format&fit=crop"
   ];
   var bg = document.getElementById("splashHeroBg");
   if(bg){
-    bg.style.background = 'linear-gradient(to bottom,rgba(19,25,33,.82),rgba(19,25,33,.72) 52%,rgba(19,25,33,.98)),url("' + heroImgs[0] + '") center/cover no-repeat';
+    bg.style.background = 'linear-gradient(to bottom,rgba(11,18,26,.62),rgba(11,18,26,.76) 56%,rgba(11,18,26,.98)),url("' + heroImgs[0] + '") center/cover no-repeat';
   }
   var pitchEl = document.getElementById("splashInlinePitch");
   if(pitchEl) pitchEl.textContent = "منصة ISTAJIR شريك يعمل على تسهيل إيجاد الإيجار والبيع في موريتانيا، ونوصل البائع بالمشتري مباشرة دون تدخل بينهم.";
